@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Buddy Pill Finder",
+  "description": "A clinical support tool for healthcare professionals to identify unknown medications and access verified clinical data to prevent adverse drug reactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
